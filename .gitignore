@@ -1,5 +1,4 @@
 /.phpunit.cache
-/session.madaline
 /bootstrap/ssr
 /node_modules
 /public/build
@@ -27,3 +26,6 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+/session.madeline
+*.php.lock
